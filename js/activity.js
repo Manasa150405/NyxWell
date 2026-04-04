@@ -197,7 +197,7 @@ class ActivityHub {
     };
     animate();
   }
-
+   //zen safespace
   // --- ZEN PATTERN FOCUS ENGINE (PATH TRACING) ---
   initPattern() {
     let focus = 0;
